@@ -126,3 +126,5 @@ apps/web/next-env.d.ts
 
 # Benchmark output
 benchmark-results/
+!apps/web/public/images/mailvantas-logo.png
+MailVantas_credential_form_false_negative.patch
