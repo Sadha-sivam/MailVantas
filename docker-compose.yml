@@ -1,0 +1,26 @@
+# Runs the API and the web console. Secrets come from .env (see .env.example).
+services:
+  api:
+    build: .
+    env_file: .env
+    environment:
+      MAILVANTAS_CORS_ORIGINS: ${MAILVANTAS_CORS_ORIGINS:-http://localhost:3000}
+    ports:
+      - "127.0.0.1:8000:8000"
+    volumes:
+      - fishingmails_data:/data
+    restart: unless-stopped
+
+  web:
+    build:
+      context: ./apps/web
+      args:
+        NEXT_PUBLIC_API_URL: ${NEXT_PUBLIC_API_URL:-http://localhost:8000}
+    ports:
+      - "127.0.0.1:3000:3000"
+    depends_on:
+      - api
+    restart: unless-stopped
+
+volumes:
+  fishingmails_data:

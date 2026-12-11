@@ -1,0 +1,11 @@
+# Runtime dependencies for the FishingMails API (Python 3.11+)
+fastapi==0.142.2
+starlette==1.7.0
+uvicorn==0.54.0
+pydantic==2.13.5
+PyJWT==2.15.1
+requests==2.34.2
+urllib3==2.8.0
+python-multipart==0.0.32
+cryptography==46.0.4
+python-dotenv>=1.0,<2.0

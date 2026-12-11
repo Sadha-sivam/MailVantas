@@ -1,0 +1,128 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+/lib/
+/lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+cover/
+
+# Environments & Virtual Envs
+.env
+.env.*
+!.env.example
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+.venv/
+
+# Node & Next.js
+node_modules/
+.next/
+out/
+.turbo/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Platform & Sandbox Volatile/Temp Artifacts
+apps/sandbox/temp_emails/
+scratch/
+data/neo4j/
+data/duckdb/
+data/*.db
+data/*.sqlite
+*.db
+*.sqlite
+*.log
+*.db-journal
+*.db-wal
+*.db-shm
+data/
+*.duckdb.tmp
+
+# Security / Secrets
+*.pem
+*.key
+*.token
+secrets.json
+
+# IDEs and Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Temporary Audit Artifacts & Screenshots
+*.png
+!apps/web/public/logo.png
+!assets/logo.png
+!assets/dashboard.png
+!assets/dashboard-console.png
+!assets/agents-thinking.png
+!assets/reasoning-trace.png
+audit_results_*.json
+authoritative_dom_*.json
+live_llm_dom_*.json
+provider_precheck*
+security_regression_results.json
+start_backend.py
+run_*_causality_audit.py
+verify_*_dom.py
+audit_suite.py
+test_adversarial_injection.eml
+
+# Next.js generated type references
+apps/web/next-env.d.ts
+
+# Local databases
+*.db
+*.db-wal
+*.db-shm
+
+# Benchmark output
+benchmark-results/

@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>MailVantas Gmail Guard</title>
+  <style>
+    body{width:320px;margin:0;padding:16px;font:13px Arial,sans-serif;color:#172033;background:#f8fafc}
+    h1{font-size:17px;margin:0 0 5px}p{color:#64748b;line-height:1.45}
+    label{display:block;font-weight:700;margin:12px 0 5px}
+    input{box-sizing:border-box;width:100%;padding:9px;border:1px solid #cbd5e1;border-radius:7px}
+    button{margin-top:12px;width:100%;padding:10px;border:0;border-radius:7px;background:#1d4ed8;color:#fff;font-weight:700;cursor:pointer}
+    #status{margin-top:10px;font-size:12px;white-space:pre-wrap;color:#334155}
+    .note{font-size:11px;background:#eff6ff;padding:9px;border-radius:7px}
+  </style>
+</head>
+<body>
+  <h1>MailVantas Gmail Guard</h1>
+  <p>Connect this extension to your local MailVantas API.</p>
+  <label for="api">API base URL</label>
+  <input id="api" value="http://127.0.0.1:8000">
+  <label for="token">MailVantas bearer token</label>
+  <input id="token" type="password" placeholder="Paste your development token">
+  <button id="save">Save and test connection</button>
+  <div id="status">Not connected</div>
+  <p class="note">Prototype note: the token is stored in this browser profile. Use only a local development token. Do not use a production credential here.</p>
+  <script src="popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,39 @@
+/* MailVantas Gmail-native visual layer. All findings originate from the authenticated API. */
+.mv-indicator{display:inline-flex;align-items:center;gap:7px;margin:0 0 0 10px;padding:7px 12px;border-radius:999px;border:1px solid transparent;font:800 13px/1.1 Arial,sans-serif;white-space:nowrap;vertical-align:middle;cursor:pointer;position:relative;z-index:1}
+.mv-indicator:hover{filter:brightness(.97);box-shadow:0 2px 7px #0002}
+.mv-benign{color:#075b22;background:#b8f2ce;border-color:#a3e9bd}
+.mv-suspicious{color:#7c3500;background:#ffc83d;border-color:#f5b92d}
+.mv-malicious{color:#8f1010;background:#ff7777;border-color:#fa6666}
+.mv-analyzing{color:#0751b9;background:#a9ddff;border-color:#8acfff}
+.mv-inconclusive{color:#54128c;background:#e7b8fa;border-color:#dba1f5}
+.mv-indicator-label{line-height:1}
+@keyframes mv-pulse{50%{opacity:.5;transform:scale(.94)}}
+
+/* Report card mirrors the approved two-column Gmail reading-pane composition. */
+.mv-report-card{box-sizing:border-box;width:100%;max-width:720px;padding:15px 18px 13px;margin:10px 0 14px;border:1.5px solid #ff8a00;border-radius:15px;background:linear-gradient(120deg,#fffaf2,#fff);box-shadow:0 3px 12px #00000012;color:#111827;font-family:Arial,sans-serif}
+.mv-report-card.mv-benign{border-color:#27ae60}.mv-report-card.mv-malicious{border-color:#ed4545}.mv-report-card.mv-analyzing{border-color:#2388e8}.mv-report-card.mv-inconclusive{border-color:#a855c7}
+.mv-report-brand{display:flex;align-items:center;gap:9px;color:#0755c9;font-size:24px;font-weight:800;margin-bottom:10px}
+.mv-brand-shield{display:inline-grid;place-items:center;width:34px;height:38px;border-radius:11px 11px 15px 15px;background:linear-gradient(145deg,#1678e8,#1746a2);color:white;font-size:22px}
+
+.mv-report-verdict{font-size:22px;font-weight:800;color:#e45a00;margin:0 0 14px}
+.mv-benign .mv-report-verdict{color:#07812c}.mv-malicious .mv-report-verdict{color:#c31818}.mv-analyzing .mv-report-verdict{color:#075cc6}.mv-inconclusive .mv-report-verdict{color:#7015a3}
+.mv-report-risk{display:flex;align-items:center;gap:14px;font-size:19px;font-weight:700;margin-bottom:17px}
+.mv-risk-value{background:#ffc32d;border-radius:14px;padding:8px 19px;color:#111;box-shadow:0 2px 5px #0002}
+.mv-report-reason,.mv-report-recommendation{padding:11px 0 0;border-top:1px solid #eee3d5;margin-top:10px;font-size:14px;line-height:1.4}
+.mv-report-reason strong{color:#0758c8}.mv-report-recommendation strong{color:#087a24}
+.mv-report-reason p,.mv-report-recommendation p{margin:4px 0 0;color:#111}
+.mv-report-evidence{margin-top:11px;border-top:1px solid #e5e7eb;padding-top:8px;font-size:12px;color:#334155}
+.mv-report-evidence summary{cursor:pointer;font-weight:700}
+.mv-report-evidence ul{margin:7px 0;padding-left:19px;line-height:1.5;overflow-wrap:anywhere}
+.mv-inline-report{max-width:100%;margin:0 0 16px}
+.mv-floating-card{position:fixed;z-index:2147483646;left:9.5vw;top:35%;width:min(320px,calc(100vw - 24px));filter:drop-shadow(0 10px 16px #10203a35);font-family:Arial,sans-serif}
+.mv-floating-card .mv-report-card{padding:13px;border-radius:17px}
+
+.mv-floating-card .mv-report-brand{font-size:18px}
+.mv-floating-card .mv-report-verdict{font-size:15px}
+.mv-floating-card .mv-report-risk{font-size:13px;gap:6px;flex-wrap:wrap}
+.mv-floating-card .mv-risk-value{padding:5px 10px}
+.mv-floating-card .mv-report-reason,.mv-floating-card .mv-report-recommendation{font-size:12px}
+.mv-floating-close{position:absolute;right:8px;top:7px;z-index:2;border:0;background:#fff9;border-radius:50%;width:24px;height:24px;font-size:19px;cursor:pointer}
+.mv-report-continue{margin-top:10px;border:0;border-radius:7px;padding:9px 12px;background:#b91c1c;color:white;font-weight:700;cursor:pointer}
+
